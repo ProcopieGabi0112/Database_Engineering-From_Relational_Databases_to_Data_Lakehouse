@@ -74,18 +74,46 @@ The project explores several database technologies and open-source tools.
 ## Repository Structure
 
 ```text
-├── 01-business-case/
-├── 02-database-design/
-├── 03-relational-databases/
+├── 01-database-design/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
+│
+├── 02-database-development/
 │   ├── oracle/
 │   ├── sql-server/
 │   └── postgresql/
 │
-├── 04-data-warehouse/
-├── 05-data-lake/
-├── 06-data-lakehouse/
-├── 07-documentation/
+├── 03-datawarehouse-design/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
 │
+├── 04-datawahouse-development/
+│   ├── oracle/
+│   ├── sql-server/
+│   └── postgresql/
+|
+├── 05-datalake-design/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
+│
+├── 06-datalake-development/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
+│
+├── 07-datalakehouse-design/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
+│
+├── 08-datalakehouse-development/
+│   ├── entity_relationship_diagram/
+│   ├── conceputual_diagram/
+│   └── logical_diagram/
+|
 └── README.md
 ```
 
