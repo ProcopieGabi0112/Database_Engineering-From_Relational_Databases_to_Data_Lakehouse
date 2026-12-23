@@ -74,8 +74,6 @@ The project explores several database technologies and open-source tools.
 ## Repository Structure
 
 ```text
-database-engineering/
-│
 ├── 01-business-case/
 ├── 02-database-design/
 ├── 03-relational-databases/
